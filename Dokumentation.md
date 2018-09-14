@@ -1,1 +1,1 @@
-### Dokumentation der IN17 zu dem Projekt > Erfassung und Darstellung von Übernachtungen und Ankünfte in Nord-Deutschland > 
+### Dokumentation der IN17 zu dem Projekt > Erfassung und Darstellung von Übernachtungen und Ankünfte in Nord-Deutschland
