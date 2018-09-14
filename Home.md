@@ -8,4 +8,6 @@
 ### Datenschutz:
 - Rest der SQL-Gruppe
 
+### Web-Entwicklung:
+- Phil, Kilian, Yannik
 
